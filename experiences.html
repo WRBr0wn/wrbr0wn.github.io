@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Experiences | Wyatt Brown</title>
+    <meta name="description" content="Experiences, a project by Wyatt Brown, with a live demo.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'self'">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Experiences | Wyatt Brown">
+    <meta property="og:description" content="Experiences, a project by Wyatt Brown, with a live demo.">
+    <meta property="og:image" content="https://wrbr0wn.github.io/images/prof-headshot-cropped.jpg">
+    <meta property="og:url" content="https://wrbr0wn.github.io/experiences.html">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://wrbr0wn.github.io/experiences.html">
+    <link href="css/modern.css" rel="stylesheet" type="text/css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="preload" href="fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Inter-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+
+<main class="bento-grid">
+
+    <nav class="card nav-bar">
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="experiences.html" class="active">Experiences</a>
+        </div>
+    </nav>
+
+    <section class="card gallery-intro">
+        <div class="intro-text">
+            <h1>Experiences</h1>
+            <p class="stack-tag">React &middot; TypeScript &middot; Vite &middot; MapLibre GL JS &middot; zod; local Node server in the full app</p>
+            <p>Experiences keeps the things you go to: concerts, ballgames, conventions, restaurants, and trips, each with its details, notes, and every photo and video, on one map and in timelines. It began as a replacement for the Live Nation app&rsquo;s timeline, which holds 8 photos or videos per show and has no real place for opening acts, and grew to cover everything else worth remembering.</p>
+            <p>Today it runs for one person: a React app and a small Node server on a home PC, reached from a phone over a private network. The structure is meant for more than that. The pages reach data through one client module, so the server behind them can be swapped without changing them. Every record already carries its owner, so accounts for other people need no data migration. The client and the server validate each record against the same zod schemas, and every write is checked against the whole dataset before it saves. Lookups to MLB&rsquo;s Stats API, setlist.fm, and OpenStreetMap fill in what would otherwise be typed, and only ever suggest.</p>
+            <p>The next step is getting it to other people. I&rsquo;m weighing a hosted version against a phone app that keeps each person&rsquo;s records and photos on their own device, so no server ever holds anyone&rsquo;s pictures.</p>
+            <p>The demo below is the same app built as a static site. Its data is invented and lives only in your browser: edits go through the same validation as the real app, and a reload starts over. Features that need the server, such as the MLB lookup, are shown but switched off.</p>
+            <p>If this is something you would use, <a href="mailto:wyattrbrown@gmail.com">I&rsquo;d like to hear from you</a>.</p>
+            <p><a href="/experiences-demo/" class="btn secondary">Open the demo full screen</a></p>
+        </div>
+    </section>
+
+    <div class="card demo-card">
+        <iframe src="/experiences-demo/" title="Experiences live demo" loading="lazy"></iframe>
+    </div>
+
+</main>
+
+<footer class="main-footer">
+    <div class="footer-meta">
+        <span>Wyatt Brown</span>
+        <span>Data Science &middot; University of Minnesota</span>
+        <span>&copy; 2026</span>
+    </div>
+</footer>
+
+</body>
+</html>
