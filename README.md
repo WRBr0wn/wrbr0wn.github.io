@@ -6,7 +6,7 @@ Live at [wrbr0wn.github.io](https://wrbr0wn.github.io) and [wyattbrown.info](htt
 
 ## What is here
 
-Two pages. The homepage covers my experience and technical projects, and links out to the code or the running app where one is public. `DrawnAtDusk.html` is my art gallery, 27 acrylic and scratchboard pieces with a lightbox viewer.
+Three pages. The homepage covers my experience and technical projects, and links out to the code or the running app where one is public. `experiences.html` describes the Experiences project and frames its live demo. `DrawnAtDusk.html` is my art gallery, 27 acrylic and scratchboard pieces with a lightbox viewer.
 
 ## Projects on the homepage
 
@@ -14,6 +14,7 @@ Two pages. The homepage covers my experience and technical projects, and links o
 - **Java-to-TypeScript Port with Claude Code.** A Java transit simulator ported to strict TypeScript, with checks after every edit. Claude Code, TypeScript, Playwright. Course project.
 - **Vending Machine Assortment Optimization.** Predict-then-optimize over a 239-machine fleet. Python and Julia/JuMP. [Write-up](https://github.com/WRBr0wn/Vending-Machine-Sales-Public).
 - **Trained Head vs. Foundation Model.** A DINOv2-based classifier against zero-shot Gemini 2.5 Flash on Food-101. PyTorch. Course project.
+- **Experiences.** An app for keeping your shows, games, conventions, and trips on a map and in timelines, with no cap on photos or video. Built for one user today and structured to grow. React, TypeScript, Vite, MapLibre GL JS, zod; local Node server in the full app. [Live demo](https://wrbr0wn.github.io/experiences-demo/).
 - **Pec-King Order.** Multi-agent reinforcement learning under uncertainty. JAX, Flax, gymnax. Course project.
 - **Graphical Particle Simulator.** Java engine behind a Python Flask API, containerized. [Code](https://github.com/WRBr0wn/Particle-Simulator).
 
@@ -23,6 +24,7 @@ No build step and no framework. A page loads its CSS, and the gallery additional
 
 ```
 ├── index.html          Homepage
+├── experiences.html    Experiences project page and live demo
 ├── DrawnAtDusk.html    Art gallery
 ├── 404.html
 ├── css/
