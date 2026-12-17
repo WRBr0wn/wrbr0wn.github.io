@@ -276,6 +276,8 @@ body::after {
 .project-card.no-link { cursor: default; }
 .project-card.no-link:hover { transform: none; box-shadow: none; }
 .project-card.no-link:hover .card-bg { transform: none; }
+/* A provisional name rides beside the title, lighter so it reads as a label. */
+.working-title { font-weight: 400; font-size: 0.75em; color: #ccc; }
 
 /* Card over a light photo. The shared overlay fades from clear to dark across the
    text itself, which leaves the title on near-white. Here the fade finishes in the
