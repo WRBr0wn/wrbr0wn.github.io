@@ -13,10 +13,11 @@ Three pages. The homepage covers my experience and technical projects, and links
 - **Hint Bank.** Real-time multiplayer web game. React, TypeScript, Cloudflare Workers. [Play it](https://wrbr0wn.github.io/hintbank/).
 - **Java-to-TypeScript Port with Claude Code.** A Java transit simulator ported to strict TypeScript, with checks after every edit. Claude Code, TypeScript, Playwright. Course project.
 - **Vending Machine Assortment Optimization.** Predict-then-optimize over a 239-machine fleet. Python and Julia/JuMP. [Write-up](https://github.com/WRBr0wn/Vending-Machine-Sales-Public).
-- **Trained Head vs. Foundation Model.** A DINOv2-based classifier against zero-shot Gemini 2.5 Flash on Food-101. PyTorch. Course project.
 - **Experiences.** An app for keeping your shows, games, conventions, and trips on a map and in timelines, with no cap on photos or video. Built for one user today and structured to grow. React, TypeScript, Vite, MapLibre GL JS, zod; local Node server in the full app. [Live demo](https://wrbr0wn.github.io/experiences-demo/).
+- **Trained Head vs. Foundation Model.** A DINOv2-based classifier against zero-shot Gemini 2.5 Flash on Food-101. PyTorch. Course project.
 - **Pec-King Order.** Multi-agent reinforcement learning under uncertainty. JAX, Flax, gymnax. Course project.
 - **Graphical Particle Simulator.** Java engine behind a Python Flask API, containerized. [Code](https://github.com/WRBr0wn/Particle-Simulator).
+- **Stacks** (working title). A home library drawn as a bookshelf, with copies, reads, and covers. React, TypeScript, Vite, zod. In progress; no public code or demo yet.
 
 ## Stack
 
