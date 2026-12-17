@@ -347,6 +347,9 @@ body::after {
 .intro-text p { color: var(--text-secondary); font-size: 1.1rem; }
 .intro-text p a:not(.btn) { color: var(--accent); text-decoration: underline; }
 .intro-text p a:not(.btn):hover { color: var(--text-primary); }
+/* A box that opens on a paragraph, not a heading, would otherwise carry the
+   paragraph's top margin on top of the card padding. */
+.project-intro .intro-text > :first-child { margin-top: 0; }
 .intro-logo { flex: 1; text-align: center; }
 .intro-logo img { width: 180px; height: auto; filter: drop-shadow(0 0 10px rgba(82, 186, 213, 0.3)); }
 .g-short { display: none; }
